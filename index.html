@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Keith Smith | EYH — Elevate Your Hustle</title>
+  <meta name="description" content="Credit Coach. Financial Educator. @keepthecreditdad" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: linear-gradient(160deg, #0d344e 0%, #081f30 100%); min-height: 100vh; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #e8f4fd; padding: 20px 16px 40px; }
+    .container { max-width: 480px; margin: 0 auto; }
+    .profile { text-align: center; padding: 32px 0 24px; }
+    .avatar { width: 88px; height: 88px; background: linear-gradient(135deg, #7cda24, #5cb81a); border-radius: 50%; margin: 0 auto 16px; display: flex; align-items: center; justify-content: center; font-size: 2.4rem; box-shadow: 0 0 0 3px #0d344e, 0 0 0 5px #7cda24; }
+    .name { font-size: 1.5rem; font-weight: 800; color: #fff; letter-spacing: -0.5px; margin-bottom: 4px; }
+    .handle { font-size: 0.9rem; color: #7cda24; font-weight: 700; letter-spacing: 0.5px; margin-bottom: 10px; }
+    .bio { font-size: 0.88rem; color: #a8d8ea; line-height: 1.6; max-width: 320px; margin: 0 auto; }
+    .section-label { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: #4a7a9b; margin: 24px 0 10px; padding-left: 4px; }
+    .featured-card { background: linear-gradient(135deg, #1a4a6e, #0f3350); border: 1.5px solid #7cda24; border-radius: 16px; padding: 20px; margin-bottom: 10px; text-decoration: none; display: block; transition: transform 0.15s ease; position: relative; overflow: hidden; }
+    .featured-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, #7cda24, #5cb81a); }
+    .featured-card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(124,218,36,0.2); }
+    .featured-tag { display: inline-block; background: #7cda24; color: #0d344e; font-size: 0.62rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; padding: 3px 8px; border-radius: 20px; margin-bottom: 10px; }
+    .featured-title { font-size: 1.1rem; font-weight: 800; color: #fff; margin-bottom: 6px; }
+    .featured-desc { font-size: 0.82rem; color: #a8d8ea; line-height: 1.5; }
+    .featured-arrow { position: absolute; right: 20px; top: 50%; transform: translateY(-50%); font-size: 1.4rem; color: #7cda24; }
+    .link-btn { display: flex; align-items: center; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 14px; padding: 14px 18px; margin-bottom: 10px; text-decoration: none; color: #e8f4fd; transition: all 0.15s ease; gap: 14px; }
+    .link-btn:hover { background: rgba(124,218,36,0.1); border-color: rgba(124,218,36,0.4); transform: translateY(-1px); }
+    .link-icon { font-size: 1.4rem; width: 36px; text-align: center; flex-shrink: 0; }
+    .link-text { flex: 1; }
+    .link-title { font-size: 0.95rem; font-weight: 700; color: #fff; line-height: 1.2; }
+    .link-sub { font-size: 0.75rem; color: #6b9ab8; margin-top: 2px; }
+    .link-chevron { color: #4a7a9b; font-size: 0.9rem; flex-shrink: 0; }
+    .booking-btn { display: flex; align-items: center; background: linear-gradient(135deg, #7cda24, #5cb81a); border-radius: 14px; padding: 16px 20px; margin-bottom: 10px; text-decoration: none; color: #0d344e; transition: all 0.15s ease; gap: 14px; }
+    .booking-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(124,218,36,0.35); }
+    .booking-btn .link-title { color: #0d344e; font-size: 1rem; }
+    .booking-btn .link-sub { color: #1a5c00; }
+    .booking-btn .link-chevron { color: #0d344e; }
+    .social-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 2px; }
+    .social-btn { display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 6px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 14px; padding: 16px 10px; text-decoration: none; color: #e8f4fd; transition: all 0.15s ease; }
+    .social-btn:hover { background: rgba(124,218,36,0.1); border-color: rgba(124,218,36,0.4); transform: translateY(-1px); }
+    .social-btn .s-icon { font-size: 1.6rem; }
+    .social-btn .s-name { font-size: 0.78rem; font-weight: 700; color: #fff; }
+    .social-btn .s-handle { font-size: 0.68rem; color: #6b9ab8; }
+    .divider { height: 1px; background: linear-gradient(90deg, transparent, #1a4a6e, transparent); margin: 28px 0; }
+    .footer { text-align: center; padding-top: 8px; }
+    .footer-logo { font-size: 1rem; font-weight: 800; color: #7cda24; margin-bottom: 6px; }
+    .footer-tagline { font-size: 0.75rem; color: #4a7a9b; line-height: 1.6; }
+    .footer a { color: #4a7a9b; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="profile">
+      <div class="avatar">&#x1F4B3;</div>
+      <div class="name">Keith Smith</div>
+      <div class="handle">@keepthecreditdad</div>
+      <div class="bio">Credit coach. Financial educator. Helping you build real credit and generational wealth — no fluff, just results.</div>
+    </div>
+    <div class="section-label">&#x1F525; Start Here</div>
+    <a href="https://eyh-credit-coach-zuhdyvcgmb9zpumgarq2vr.streamlit.app/" target="_blank" class="featured-card">
+      <div class="featured-tag">&#x2728; Free AI Tool</div>
+      <div class="featured-title">&#x1F4B3; EYH Credit Coach</div>
+      <div class="featured-desc">Get personalized credit advice — disputes, utilization, building from scratch. Powered by AI, built on Keith's expertise.</div>
+      <div class="featured-arrow">&#x2192;</div>
+    </a>
+    <a href="https://calendly.com/koach_k/eyh-strategy-call" target="_blank" class="booking-btn">
+      <div class="link-icon">&#x1F4C5;</div>
+      <div class="link-text">
+        <div class="link-title">Book a Strategy Call</div>
+        <div class="link-sub">1-on-1 with Keith — let's map your credit game plan</div>
+      </div>
+      <div class="link-chevron">&#x203A;</div>
+    </a>
+    <a href="https://elevateyourhustle.life/credit" target="_blank" class="link-btn">
+      <div class="link-icon">&#x1F310;</div>
+      <div class="link-text">
+        <div class="link-title">Elevate Your Hustle</div>
+        <div class="link-sub">elevateyourhustle.life/credit</div>
+      </div>
+      <div class="link-chevron">&#x203A;</div>
+    </a>
+    <div class="divider"></div>
+    <div class="section-label">&#x1F4F1; Follow the Movement</div>
+    <div class="social-grid">
+      <a href="https://www.tiktok.com/@keiththecreditdadd" target="_blank" class="social-btn">
+        <div class="s-icon">&#x1F3B5;</div>
+        <div class="s-name">TikTok</div>
+        <div class="s-handle">@keiththecreditdadd</div>
+      </a>
+      <a href="https://www.instagram.com/elevate.your.hustle/" target="_blank" class="social-btn">
+        <div class="s-icon">&#x1F4F8;</div>
+        <div class="s-name">Instagram</div>
+        <div class="s-handle">@elevate.your.hustle</div>
+      </a>
+      <a href="https://www.facebook.com/profile.php?id=100066623745109" target="_blank" class="social-btn">
+        <div class="s-icon">&#x1F4D8;</div>
+        <div class="s-name">Facebook Page</div>
+        <div class="s-handle">EYH Community</div>
+      </a>
+      <a href="https://www.facebook.com/keith.v.smith.10" target="_blank" class="social-btn">
+        <div class="s-icon">&#x1F464;</div>
+        <div class="s-name">Facebook</div>
+        <div class="s-handle">Keith V. Smith</div>
+      </a>
+      <a href="https://www.youtube.com/@keiththecreditdad" target="_blank" class="social-btn">
+        <div class="s-icon">&#x25B6;&#xFE0F;</div>
+        <div class="s-name">YouTube</div>
+        <div class="s-handle">@keiththecreditdad</div>
+      </a>
+      <a href="https://www.youtube.com/@affordingtheluxuries" target="_blank" class="social-btn">
+        <div class="s-icon">&#x25B6;&#xFE0F;</div>
+        <div class="s-name">YouTube</div>
+        <div class="s-handle">@affordingtheluxuries</div>
+      </a>
+    </div>
+    <div class="divider"></div>
+    <div class="footer">
+      <div class="footer-logo">EYH — Elevate Your Hustle</div>
+      <div class="footer-tagline"><a href="https://elevateyourhustle.life">elevateyourhustle.life</a></div>
+    </div>
+  </div>
+</body>
+</html>
